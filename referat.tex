@@ -2,7 +2,8 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage[ngerman]{babel}
-\usepackage{fourier}
+\usepackage[autostyle]{csquotes}
+\usepackage{fourier} % Utopia (Text und Mathematik)
 \usepackage{musicography}
 \usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=3cm]{geometry}
 \usepackage{booktabs,array}
@@ -12,6 +13,10 @@
 \usepackage{hyperref}
 \usepackage{tabularx}
 \usepackage{fancyhdr}
+\usepackage{xcolor}
+
+\newcommand{\minute}[1]{%
+  \nobreak\hspace{0.2em}\mbox{\footnotesize\textcolor{black!50}{[#1]}}}
 
 \makeatletter
 \newcommand\dynamic[1]{{\normalfont\bfseries\itshape
@@ -19,6 +24,8 @@
 \newcommand{\put@muskern}{\let\put@muskern\muskern}
 \newcommand{\muskern}{\kern-.12ex}
 \makeatother
+
+\newcommand{\anapaest}{\musThirtySecond\musThirtySecond\musSixteenth}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt}
@@ -34,16 +41,15 @@
 
 \begin{document}
 
-{\LARGE\bfseries Max Reger: Variationen und Fuge über ein Thema von J.\,S. Bach, Op.\,81 (1905)}\\[2pt]
-{\large Variation VI: \emph{Allegro molto}}\\[3pt]
+{\LARGE\bfseries Max \textsc{Reger}: Variationen und Fuge über ein Thema von J.\,S.~Bach, op.\,81 (1905) — Variation VI, \emph{Allegro molto}}\\[18pt]
 Albert Mañosa Sardà \hfill Referat HE-3 vom 17.12.2026\\
 Dozent: Michael Flade
 
 \section{Angaben zum Stück}
 \begin{tabular}{@{}>{\bfseries}l p{13.2cm}@{}}
 \toprule
-Komponist & Max Reger (1873--1916)\\
-Titel & \href{https://youtu.be/QijUP_0yehw?t=1258}{\emph{Variationen und Fuge über ein Thema von J.\,S. Bach}, op.\,81}\\
+Komponist & Max \textsc{Reger} (1873--1916)\\
+Titel & \href{https://youtu.be/QijUP_0yehw?t=1258}{Variationen und Fuge über ein Thema von J.\,S. Bach, op.\,81}\\
 Ausschnitt & Variation VI, \emph{Allegro molto} [11:26–12:58]\\
 Besetzung & Klavier solo\\
 Entstehungszeit & 1904--05\\
@@ -55,7 +61,7 @@ Interpret & András Schiff (live, ca.\ 1992)\\
 Wie verändert Max Reger das ursprüngliche Thema von J.\,S. Bach in der sechsten Variation, und welche musikalischen Mittel verwendet er dabei?
 
 \section{Analyse des ursprünglichen Bach-Themas}
-Das Thema steht in h-Moll im \musMeter{6}{8}-Takt, Tempoangabe \emph{Andante (quasi Adagio)}. Die Melodie ist \emph{dolce, quasi Oboe solo} gestaltet und erinnert an das Oboen-Solo aus \href{https://youtu.be/qWGRlawxI2A?t=595}{Bachs Kantate BWV 128, \emph{Auf Christi Himmelfahrt allein} (Aria für Alto und Tenor)}. Es gliedert sich in vier Abschnitte:
+Das Thema steht in h-Moll im \musMeter{6}{8}-Takt, Tempoangabe \emph{Andante (quasi Adagio)}. Die Melodie ist \emph{dolce, quasi Oboe solo} gestaltet und erinnert an das Oboen-Solo aus \href{https://youtu.be/qWGRlawxI2A?t=595}{Bachs Kantate BWV 128, \textquote{Auf Christi Himmelfahrt allein} (Aria für Alto und Tenor)}. Es gliedert sich in vier Abschnitte:
 
 \smallskip
 \begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}p{2cm} X@{}}
@@ -94,18 +100,18 @@ Reger verwandelt das Bach-Thema in der sechsten Variation durch eine neue rhythm
 \section*{Anhang: Verlauf der Variation VI nach Takten}
 \small
 \smallskip
-\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}p{4.4cm} X@{}}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}p{4.4cm} X@{}}
 \toprule
 Takte & Material & Stimme, Register & Dynamik, Vortrag\\
 \midrule
-93--96 & Hauptthema der Variation & Mittellage bis Extremregister & \dynamic{f}\\
-97--99 & Kadenz nach h-Moll, Thema~\textbf{a} & Bass, oktaviert, über Orgelpunkt h; Diskant mit Akkordkaskade; Schlusstöne im Sopran & \dynamic{ff}\\
-100--101 & Thema~\textbf{b}, 1.\ Hälfte & hohe Oktaven rechts, links arpeggiert & \dynamic{p}, Crescendo am Ende\\
-102--103 & Triolenskala; Hauptthema auf fis, Thema~\textbf{b}, 2.\ Hälfte & hohe Oktaven rechts, Sechzehntel auf unbetonten Zeiten & \\
-104--106 & Thema~\textbf{c}, 1.\ Hälfte & Tenor, um eine Achtel verschoben & \dynamic{p}, \emph{sempre assai leggiero}, legato\\
-107--109 & Thema~\textbf{c}, 2.\ Hälfte & Sopran, doppelte Notenwerte & \dynamic{ppp}\\
-110--113 & Hauptthema; Thema~\textbf{d}, 1.\ Hälfte & Sopran & \dynamic{mf}\\
-114--115 & Thema~\textbf{d}?, Schluss & & \dynamic{fff}, \emph{con tutta la forza}\\
+93--96 \minute{11:26} & Hauptthema der Variation & Mittellage bis Extremregister & \dynamic{f}\\
+97--99 \minute{11:43} & Kadenz nach h-Moll, Thema~\textbf{a} & Bass, oktaviert, über Orgelpunkt h; Diskant mit Akkordkaskade; Schlusstöne im Sopran & \dynamic{ff}\\
+100--101 \minute{11:51} & Thema~\textbf{b}, 1.\ Hälfte & hohe Oktaven rechts, links arpeggiert & \dynamic{p}, Crescendo am Ende\\
+102--103 \minute{11:59} & Triolenskala; Hauptthema auf fis, Thema~\textbf{b}, 2.\ Hälfte & hohe Oktaven rechts, Sechzehntel auf unbetonten Zeiten & \\
+104--106 \minute{12:08} & Thema~\textbf{c}, 1.\ Hälfte & Tenor, um eine Achtel verschoben & \dynamic{p}, \emph{sempre assai leggiero}, legato\\
+107--109 \minute{12:17} & Thema~\textbf{c}, 2.\ Hälfte & Sopran, doppelte Notenwerte & \dynamic{ppp}\\
+110--113 \minute{12:23} & Hauptthema; Thema~\textbf{d}, 1.\ Hälfte & Sopran & \dynamic{mf}\\
+114--115 \minute{12:27} & Thema~\textbf{d}?, Schluss & & \dynamic{fff}, \emph{con tutta la forza}\\
 \bottomrule
 \end{tabularx}
 
