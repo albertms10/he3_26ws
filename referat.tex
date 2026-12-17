@@ -1,0 +1,112 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[ngerman]{babel}
+\usepackage{fourier}
+\usepackage{musicography}
+\usepackage[a4paper,top=2.5cm,bottom=2.5cm,left=3cm,right=3cm]{geometry}
+\usepackage{booktabs,array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+
+\makeatletter
+\newcommand\dynamic[1]{{\normalfont\bfseries\itshape
+  \@tfor\next:=#1\do{\put@muskern\next}\/}}
+\newcommand{\put@muskern}{\let\put@muskern\muskern}
+\newcommand{\muskern}{\kern-.12ex}
+\makeatother
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{nosep,leftmargin=1.2em}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titlespacing*{\section}{0pt}{20pt}{3pt}
+\pagestyle{empty}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\thepage}
+\sloppy
+
+\begin{document}
+
+{\LARGE\bfseries Max Reger: Variationen und Fuge über ein Thema von J.\,S. Bach, Op.\,81 (1905)}\\[2pt]
+{\large Variation VI: \emph{Allegro molto}}\\[3pt]
+Albert Mañosa Sardà \hfill Referat HE-3 vom 17.12.2026\\
+Dozent: Michael Flade
+
+\section{Angaben zum Stück}
+\begin{tabular}{@{}>{\bfseries}l p{13.2cm}@{}}
+\toprule
+Komponist & Max Reger (1873--1916)\\
+Titel & \href{https://youtu.be/QijUP_0yehw?t=1258}{\emph{Variationen und Fuge über ein Thema von J.\,S. Bach}, op.\,81}\\
+Ausschnitt & Variation VI, \emph{Allegro molto} [11:26–12:58]\\
+Besetzung & Klavier solo\\
+Entstehungszeit & 1904--05\\
+Interpret & András Schiff (live, ca.\ 1992)\\
+\bottomrule
+\end{tabular}
+
+\section{Inhaltlicher Schwerpunkt}
+Wie verändert Max Reger das ursprüngliche Thema von J.\,S. Bach in der sechsten Variation, und welche musikalischen Mittel verwendet er dabei?
+
+\section{Analyse des ursprünglichen Bach-Themas}
+Das Thema steht in h-Moll im \musMeter{6}{8}-Takt, Tempoangabe \emph{Andante (quasi Adagio)}. Die Melodie ist \emph{dolce, quasi Oboe solo} gestaltet und erinnert an das Oboen-Solo aus \href{https://youtu.be/qWGRlawxI2A?t=595}{Bachs Kantate BWV 128, \emph{Auf Christi Himmelfahrt allein} (Aria für Alto und Tenor)}. Es gliedert sich in vier Abschnitte:
+
+\smallskip
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}p{2cm} X@{}}
+\toprule
+Abschnitt & Umfang & Harmonische Struktur & Melodische und rhythmische Merkmale\\
+\midrule
+\textbf{a} & 2 & h & Überwiegend Achtelnoten \musEighth; Auftakt aus einer Achtelnote\\
+\textbf{b} & 4(2+2) & nach fis & Überwiegend Achtelnoten \musEighth; Auftakt aus einer Achtelnote\\
+\textbf{c} & 4(2T2) & e, dann D & Überwiegend Sechzehntelnoten \musSixteenth; Auftakt aus drei Sechzehnteln\\
+\textbf{d} & 4(2+2) & h & Überwiegend Sechzehntelnoten \musSixteenth; gleicher Auftakttyp wie in \textbf{c}; aufsteigende Sequenz zur Dominante; Hemiola im vorletzten Takt\\
+\bottomrule
+\end{tabularx}
+
+\section{Höranalytische Fragen}
+
+\subsection{Wodurch unterscheidet sich der Charakter der sechsten Variation vom Bach-Thema?}
+Die Variation bleibt in h-Moll, wirkt aber mit \emph{Allegro molto} und kraftvoll, energisch und entschieden. Statt der solistischen \emph{dolce}-Melodie des Themas entsteht eine deutlich dichtere Klangtextur. Das Klavierregister wird weit ausgenutzt: Oktaven springen aus der Mittellage in die extremen Höhen und Tiefen.
+
+\subsection{Wie ist das Hauptthema der Variation gestaltet, und wie hängt es mit dem Bach-Thema zusammen?}
+Ab T.\,93 erscheint das Hauptthema der Variation über vier Takte. Es beginnt wie das Bach-Thema mit einem Auftakt und erinnert an dessen Elemente, hat aber zunächst keine ausgeprägte Melodie, und harmonisch schweift es eher. Stattdessen wiederholt sich eine rhythmische Zelle ostinatoartig, der Anapäst (\musThirtySecond\,\musThirtySecond\,\musSixteenth). Die Bewegung aus der Mittellage in die extremen Register und die lange, marcato oktavierte Note des Anapästs wirken stark synkopisch. Dieses Hauptthema dient später als Modell, in das die Abschnitte \textbf{a} bis \textbf{d} eingebunden werden.
+
+\subsection{Wie werden die Abschnitte \textbf{a} und \textbf{b} integriert?}
+Auf das Hauptthema folgt eine dreitaktige Passage in h-Moll, die in den extremen Registern gipfelt. Im Diskant läuft eine Akkordkaskade der rechten Hand, im Bass steht das oktavierte Thema über einem quasi ostinaten Orgelpunkt. Thema~\textbf{a} erklingt \dynamic{ff} im Bass über dem Orgelpunkt auf h. Seine letzten beiden Töne wandern in den Sopran und führen zur Kadenz.
+
+Danach folgt in zwei Takten die erste Hälfte von Thema~\textbf{b}, mit \dynamic{p} und einem Crescendo am Phrasenende. Die rechte Hand spielt das Thema in hohen Oktaven, die Unterstimme behält die rhythmische Zelle bei, und die linke Hand ergänzt eine arpeggierte Begleitung. Nach einer absteigenden Skala aus Zweiunddreißigstel-Triolen kehrt das Hauptthema auf der Dominante fis zurück. Zugleich erscheint die zweite Hälfte von Thema~\textbf{b} in hohen Oktaven der rechten Hand, in Sechzehnteln auf unbetonten Zählzeiten.
+
+\subsection{Wie werden die Abschnitte \textbf{c} und \textbf{d} verändert?}
+Die erste Hälfte von Thema~\textbf{c} steht \dynamic{p} legato in der Tenorstimme. Das Thema ist um eine Achtelnote verschoben, sodass der Ton, der zuvor auf einer unbetonten Zählzeit lag, nun auf die betonte fällt. Die zweite Hälfte folgt in einer dreitaktigen Passage \emph{pianissimo possibile} (\dynamic{ppp}) im Sopran, mit doppelt so langen Notenwerten. Danach kehrt das Hauptthema \dynamic{mf} zurück und verbindet sich mit der ersten Hälfte von Thema~\textbf{d} im Sopran. Den Schluss bildet der letzte Teil von Thema~\textbf{d} mit einer Steigerung \emph{con tutta la forza}.
+
+\subsection{Welche Rolle spielen Rhythmus, Dynamik, Register und Klangtextur?}
+Den Rhythmus prägt das ostinate Anapäst-Motiv. Die rhythmische Anlage des Themas bleibt auf übergeordneter Ebene erkennbar, wird aber durch die wiederholte Zelle und ihre synkopische Wirkung neu gestaltet. Besonders deutlich ist der Kontrast zwischen den kraftvollen, stark synkopierten \dynamic{f}-Phrasen und den rhythmisch stabileren \dynamic{p}-Passagen. Die Dynamik reicht von \dynamic{f} und \dynamic{ff} über \dynamic{p} und \dynamic{ppp} bis zum erneuten \dynamic{mf} nach \dynamic{fff} und dem abschließenden \emph{con tutta la forza}. Mit den weiten Registerwechseln, den Oktavverdopplungen und den wechselnden Texturen ergibt das eine sehr abwechslungsreiche, intensive Klangwirkung.
+
+\section{Zusammenfassende Antwort auf die Schwerpunktfrage}
+Reger verwandelt das Bach-Thema in der sechsten Variation durch eine neue rhythmische Gestaltung, die ostinate Anapäst-Figur, weite Registerwechsel und starke dynamische Kontraste. Die Abschnitte \textbf{a} bis \textbf{d} werden in das eigenständige Hauptthema der Variation eingebunden, verändert und auf verschiedene Weise in den Klaviersatz integriert. Es entsteht eine kraftvolle, vielschichtige Variation, in der die Elemente des Themas erkennbar bleiben.
+
+\section*{Anhang: Verlauf der Variation VI nach Takten}
+\small
+\smallskip
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{3.8cm} >{\raggedright\arraybackslash}p{4.4cm} X@{}}
+\toprule
+Takte & Material & Stimme, Register & Dynamik, Vortrag\\
+\midrule
+93--96 & Hauptthema der Variation & Mittellage bis Extremregister & \dynamic{f}\\
+97--99 & Kadenz nach h-Moll, Thema~\textbf{a} & Bass, oktaviert, über Orgelpunkt h; Diskant mit Akkordkaskade; Schlusstöne im Sopran & \dynamic{ff}\\
+100--101 & Thema~\textbf{b}, 1.\ Hälfte & hohe Oktaven rechts, links arpeggiert & \dynamic{p}, Crescendo am Ende\\
+102--103 & Triolenskala; Hauptthema auf fis, Thema~\textbf{b}, 2.\ Hälfte & hohe Oktaven rechts, Sechzehntel auf unbetonten Zeiten & \\
+104--106 & Thema~\textbf{c}, 1.\ Hälfte & Tenor, um eine Achtel verschoben & \dynamic{p}, \emph{sempre assai leggiero}, legato\\
+107--109 & Thema~\textbf{c}, 2.\ Hälfte & Sopran, doppelte Notenwerte & \dynamic{ppp}\\
+110--113 & Hauptthema; Thema~\textbf{d}, 1.\ Hälfte & Sopran & \dynamic{mf}\\
+114--115 & Thema~\textbf{d}?, Schluss & & \dynamic{fff}, \emph{con tutta la forza}\\
+\bottomrule
+\end{tabularx}
+
+\end{document}
